@@ -96,10 +96,12 @@ results in the following output
 
 ### assocByKey
 
+`String k1 -> { v1: { k2: v2 } } -> [{ k1: v1, k2:v2 }]`
+
 A curried function that transforms an object of objects into an array of objects, where the key becomes a property of that object. The function will return a new array and will not mutate or destroy the original object.
 
 ```js
-const Promise = require("bluebird);
+const Promise = require("bluebird");
 
 const { getUsers } = require("./path/to/api");
 

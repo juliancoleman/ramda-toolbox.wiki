@@ -19,9 +19,13 @@
 >
 > ### [Relation](#relation-1)
 > > `fullJoin`
+> >
 > > `innerJoin`
+> >
 > > `leftJoin`
+> >
 > > `outerJoin`
+> >
 > > `rightJoin`
 >
 > ### [String](#string-1)

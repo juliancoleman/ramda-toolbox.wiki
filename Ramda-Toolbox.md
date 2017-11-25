@@ -39,7 +39,7 @@ coerceBoolean("something else"); // => "something else"
 
 ### indexByKey
 
-String k1 -> [{ k1: v1, k2:v2 }] -> { v1: { k2: v2 } }
+`String k1 -> [{ k1: v1, k2:v2 }] -> { v1: { k2: v2 } }`
 
 A curried function using Ramda that transforms an array of objects into an object of objects, where the key is the key specified and the value is the rest of the object. The function will return a new object and will not mutate or destroy the original array.
 

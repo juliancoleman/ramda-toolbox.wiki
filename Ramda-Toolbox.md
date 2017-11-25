@@ -10,6 +10,8 @@
 >
 > ### `Object`
 >
+> ### `Predicate`
+>
 > ### `Relation`
 >
 > ### `String`

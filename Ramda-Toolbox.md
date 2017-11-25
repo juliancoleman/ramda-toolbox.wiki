@@ -11,6 +11,19 @@
 > ### [Logic](#logic-1)
 >
 > ### [Math](#math-1)
+> > `bitwiseAnd`
+> >
+> > `bitwiseLeftShift`
+> >
+> > `bitwiseNot`
+> >
+> > `bitwiseOr`
+> >
+> > `bitwiseSPRightShift`
+> >
+> > `bitwiseXor`
+> >
+> > `bitwiseZFRightShift`
 >
 > ### [Object](#object-1)
 > > `assocByKey`
@@ -100,6 +113,18 @@ results in the following output
 # Logic
 
 # Math
+
+### bitwiseAnd
+
+### bitwiseLeftShift
+
+### bitwiseNot
+
+### bitwiseSPRightShift
+
+### bitwiseXor
+
+### bitwiseZFRightShift
 
 # Object
 

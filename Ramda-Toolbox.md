@@ -1,3 +1,5 @@
+# Table of Contents
+
 > ### [`Boolean`](#boolean-1)
 > > `coerceBoolean`
 >

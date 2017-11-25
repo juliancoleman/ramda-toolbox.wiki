@@ -9,6 +9,7 @@
 > > `indexByKey`
 >
 > ### [Logic](#logic-1)
+> > `filterInt`
 >
 > ### [Math](#math-1)
 > > `bitwiseAnd`
@@ -111,6 +112,10 @@ results in the following output
 ```
 
 # Logic
+
+### filterInt
+
+`String -> Number | NaN`
 
 # Math
 

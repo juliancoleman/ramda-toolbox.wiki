@@ -39,6 +39,49 @@ coerceBoolean("something else"); // => "something else"
 
 ### indexByKey
 
+String k1 -> [{ k1: v1, k2:v2 }] -> { v1: { k2: v2 } }
+
+A curried function using Ramda that transforms an array of objects into an object of objects, where the key is the key specified and the value is the rest of the object. The function will return a new object and will not mutate or destroy the original array.
+
+```js
+(async () => {
+  const indexById = indexByKey("id");
+  const users = await getUsers();
+
+  /*
+  Example `users`
+
+  [ { "id": 1,
+      "first_name": "Julian",
+      "last_name": "Coleman",
+      "email_address": "julian@email.com" },
+    { "id": 2,
+      "first_name": "Edward",
+      "last_name": "Bramanti",
+      "email_address": "edward@email.com" } ]
+  */
+
+  if (!users) {
+    throw new Error("Unable to retrieve users");
+  }
+
+  return indexById(users);
+
+})();
+
+/*
+results in the following output
+
+  { "1": { "first_name": "Julian",
+           "last_name": "Coleman",
+           "email_address": "julian@email.com"
+         },
+    "2": { "first_name": "Edward",
+           "last_name": "Bramanti",
+           "email_address": "edward@email.com" } }
+*/
+```
+
 # Logic
 
 # Math

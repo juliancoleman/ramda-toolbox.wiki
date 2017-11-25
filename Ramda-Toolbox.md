@@ -96,6 +96,8 @@ results in the following output
 
 ### assocByKey
 
+A curried function that transforms an object of objects into an array of objects, where the key becomes a property of that object. The function will return a new array and will not mutate or destroy the original object.
+
 # Predicate
 
 # Relation

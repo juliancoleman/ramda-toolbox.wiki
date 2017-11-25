@@ -1,25 +1,25 @@
 # Table of Contents
 
-> ### [`Boolean`](#boolean-1)
+> ### [Boolean](#boolean-1)
 > > `coerceBoolean`
 >
-> ### [`Function`](#function-1)
+> ### [Function](#function-1)
 >
-> ### [`List`](#list-1)
+> ### [List](#list-1)
 > > `indexByKey`
 >
-> ### [`Logic`](#logic-1)
+> ### [Logic](#logic-1)
 >
-> ### [`Math`](#math-1)
+> ### [Math](#math-1)
 >
-> ### [`Object`](#object-1)
+> ### [Object](#object-1)
 > > `assocByKey`
 >
-> ### [`Predicate`](#predicate-1)
+> ### [Predicate](#predicate-1)
 >
-> ### [`Relation`](#relation-1)
+> ### [Relation](#relation-1)
 >
-> ### [`String`](#string-1)
+> ### [String](#string-1)
 
 # Boolean
 
@@ -29,10 +29,10 @@
 Attempts to coerce a string bool into an actual bool. This only coerces the strings "true" and "false", and leaves other inputs alone to their original data type.
 
 ```js
-coerceBoolean("true");           // => true
-coerceBoolean("false");          // => false
-coerceBoolean(0);                // => 0
-coerceBoolean("something else"); // => "something else"
+RT.coerceBoolean("true");           // => true
+RT.coerceBoolean("false");          // => false
+RT.coerceBoolean(0);                // => 0
+RT.coerceBoolean("something else"); // => "something else"
 ```
 
 # Function
@@ -46,8 +46,12 @@ coerceBoolean("something else"); // => "something else"
 A curried function using Ramda that transforms an array of objects into an object of objects, where the key is the key specified and the value is the rest of the object. The function will return a new object and will not mutate or destroy the original array.
 
 ```js
-(async () => {
-  const indexById = indexByKey("id");
+const Promise = require("bluebird");
+
+const { getUsers } = require("./path/to/api");
+
+Promise.method(async () => {
+  const indexById = RT.indexByKey("id");
   const users = await getUsers();
 
   /*

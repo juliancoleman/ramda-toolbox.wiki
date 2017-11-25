@@ -4,6 +4,7 @@
 > > `coerceBoolean`
 >
 > ### [Function](#function-1)
+> > `mask`
 >
 > ### [List](#list-1)
 > > `indexByKey`
@@ -30,6 +31,7 @@
 > > `assocByKey`
 >
 > ### [Predicate](#predicate-1)
+> > `btoi`
 >
 > ### [Relation](#relation-1)
 > > `fullJoin`
@@ -59,6 +61,10 @@ RT.coerceBoolean("something else"); // => "something else"
 ```
 
 # Function
+
+### mask
+
+`Boolean b1, ..., Boolean b32 -> Number`
 
 # List
 
@@ -183,6 +189,12 @@ results in the following output
 ```
 
 # Predicate
+
+### btoi
+
+`Boolean[] | { k: v } -> Number[]`
+
+_unprotected_
 
 # Relation
 

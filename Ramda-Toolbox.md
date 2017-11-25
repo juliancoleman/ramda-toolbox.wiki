@@ -1,23 +1,23 @@
 > ### [`Boolean`](#boolean-1)
 > > `coerceBoolean`
 >
-> ### `Function`
+> ### [`Function`](#function-1)
 >
-> ### `List`
+> ### [`List`](#list-1)
 > > `indexByKey`
 >
-> ### `Logic`
+> ### [`Logic`](#logic-1)
 >
-> ### `Math`
+> ### [`Math`](#math-1)
 >
-> ### `Object`
+> ### [`Object`](#object-1)
 > > `assocByKey`
 >
-> ### `Predicate`
+> ### [`Predicate`](#predicate-1)
 >
-> ### `Relation`
+> ### [`Relation`](#relation-1)
 >
-> ### `String`
+> ### [`String`](#string-1)
 
 # Boolean
 

@@ -1,4 +1,4 @@
-> ### `Boolean`
+> ### [`Boolean`](#boolean-1)
 > > `coerceBoolean`
 >
 > ### `Function`

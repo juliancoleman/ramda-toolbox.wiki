@@ -98,6 +98,49 @@ results in the following output
 
 A curried function that transforms an object of objects into an array of objects, where the key becomes a property of that object. The function will return a new array and will not mutate or destroy the original object.
 
+```js
+const Promise = require("bluebird);
+
+const { getUsers } = require("./path/to/api");
+
+Promise.method(async () => {
+  const assocById = assocByKey("id");
+  const users = await getUsers();
+
+  /*
+  Example `users`
+
+    { "1": { "first_name": "Julian",
+              "last_name": "Coleman",
+              "email_address": "julcol03@gmail.com"
+            },
+      "2": { "first_name": "Bob",
+              "last_name": "Sagget",
+              "email_address": "bob@sagget.com" } }
+  */
+
+  if (!users) {
+    throw new Error("Unable to retrieve users");
+  }
+
+  return assocById(users);
+
+})();
+
+/*
+results in the following output
+
+[ { "id": 1,
+    "first_name": "Julian",
+    "last_name": "Coleman",
+    "email_address": "julcol03@gmail.com" },
+  { "id": 2,
+    "first_name": "Bob",
+    "last_name": "Sagget",
+    "email_address": "bob@sagget.com" } ]
+*/
+```
+
 # Predicate
 
 # Relation

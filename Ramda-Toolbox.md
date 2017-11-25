@@ -18,6 +18,11 @@
 > ### [Predicate](#predicate-1)
 >
 > ### [Relation](#relation-1)
+> > `fullJoin`
+> > `innerJoin`
+> > `leftJoin`
+> > `outerJoin`
+> > `rightJoin`
 >
 > ### [String](#string-1)
 
@@ -146,5 +151,25 @@ results in the following output
 # Predicate
 
 # Relation
+
+### fullJoin
+
+`([Object] t1, [Object] t2, String pk, String fk) -> [Object] t3`
+
+### innerJoin
+
+`([Object] t1, [Object] t2, String pk, String fk) -> [Object] t`
+
+### leftJoin
+
+`([Object] t1, [Object] t2, String pk, String fk) -> [Object] t1`
+
+### outerJoin
+
+`([Object] t1, [Object] t2, String pk, String fk) -> [Object] t3`
+
+### rightJoin
+
+`([Object] t1, [Object] t2, String pk, String fk) -> [Object] t2`
 
 # String

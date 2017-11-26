@@ -11,6 +11,8 @@
 >
 > ### [Logic](#logic-1)
 > > `filterInt`
+> >
+> > `hexToRgb`
 >
 > ### [Math](#math-1)
 > > `bitwiseAnd`
@@ -122,6 +124,10 @@ results in the following output
 ### filterInt
 
 `String -> Number | NaN`
+
+### hexToRgb
+
+`String -> Object`
 
 # Math
 

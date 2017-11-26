@@ -6,9 +6,13 @@
 > > `mask`
 >
 > ### [List](#list-1)
+> > `filterByKey`
+> >
 > > `getRange`
 > >
 > > `indexByKey`
+> >
+> > `rejectByKey`
 >
 > ### [Logic](#logic-1)
 > > `filterInt`
@@ -70,6 +74,10 @@ RT.coerceBoolean("something else"); // => "something else"
 
 # List
 
+### filterByKey
+
+`Array | Object -> Array | Object`
+
 ### getRange
 
 `Array -> Array`
@@ -122,6 +130,10 @@ results in the following output
            "email_address": "edward@email.com" } }
 */
 ```
+
+### rejectByKey
+
+`Array | Object -> Array | Object`
 
 # Logic
 

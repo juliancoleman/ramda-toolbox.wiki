@@ -6,6 +6,8 @@
 > > `mask`
 >
 > ### [List](#list-1)
+> > `getRange`
+> >
 > > `indexByKey`
 >
 > ### [Logic](#logic-1)
@@ -67,6 +69,10 @@ RT.coerceBoolean("something else"); // => "something else"
 `Boolean b1, ..., Boolean b32 -> Number`
 
 # List
+
+### getRange
+
+`Array -> Array`
 
 ### indexByKey
 

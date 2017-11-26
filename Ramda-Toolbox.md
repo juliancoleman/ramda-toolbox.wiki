@@ -1,9 +1,8 @@
 # Table of Contents
 
-> ### [Boolean](#boolean-1)
-> > `coerceBoolean`
->
 > ### [Function](#function-1)
+> > `coerceBoolean`
+> >
 > > `mask`
 >
 > ### [List](#list-1)
@@ -48,9 +47,10 @@
 >
 > ### [String](#string-1)
 
-# Boolean
+# Function
 
 ### coerceBoolean
+
 `String -> Boolean`
 
 Attempts to coerce a string bool into an actual bool. This only coerces the strings "true" and "false", and leaves other inputs alone to their original data type.
@@ -61,8 +61,6 @@ RT.coerceBoolean("false");          // => false
 RT.coerceBoolean(0);                // => 0
 RT.coerceBoolean("something else"); // => "something else"
 ```
-
-# Function
 
 ### mask
 

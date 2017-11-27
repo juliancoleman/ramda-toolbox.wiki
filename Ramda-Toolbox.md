@@ -41,6 +41,8 @@
 >
 > ### [Predicate](#predicate-1)
 > > `btoi`
+> >
+> > `localeCompare`
 >
 > ### [Relation](#relation-1)
 > > `fullJoin`
@@ -54,6 +56,7 @@
 > > `rightJoin`
 >
 > ### [String](#string-1)
+>
 
 # Function
 
@@ -223,6 +226,12 @@ results in the following output
 `Boolean[] | { k: v } -> Number[]`
 
 _unprotected_
+
+### localeCompare
+
+`String -> Number`
+
+An `R.sort` predicate that returns a new array of strings or object with the values sorted ascending.
 
 # Relation
 

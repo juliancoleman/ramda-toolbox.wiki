@@ -3,7 +3,7 @@
 > ### [Function](#function-1)
 > > `coerceBoolean`
 > >
-> > `mask`
+> > `createMask`
 >
 > ### [List](#list-1)
 > > `filterByKey`
@@ -33,6 +33,8 @@
 > > `bitwiseXor`
 > >
 > > `bitwiseZFRightShift`
+> >
+> > `mask`
 >
 > ### [Object](#object-1)
 > > `assocByKey`
@@ -68,9 +70,9 @@ RT.coerceBoolean(0);                // => 0
 RT.coerceBoolean("something else"); // => "something else"
 ```
 
-### mask
+### createMask
+`Boolean[b1, ..., b32] -> Number`
 
-`Boolean b1, ..., Boolean b32 -> Number`
 
 # List
 
@@ -158,6 +160,10 @@ results in the following output
 ### bitwiseXor
 
 ### bitwiseZFRightShift
+
+### mask
+
+`Number -> Number`
 
 # Object
 

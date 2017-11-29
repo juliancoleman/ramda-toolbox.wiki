@@ -59,6 +59,10 @@
 >
 > ### [String](#string-1)
 > > `clean`
+> >
+> > `escape`
+> >
+> > `unescape`
 >
 
 # Function
@@ -283,3 +287,23 @@ RT.clean("   clean   \t       this  ");
 
 // => "clean this"
 ``` 
+
+### escape
+
+`String -> String`
+
+Returns a new string with HTML entities escaped, without the use of the `Document` object.
+
+```js
+RT.escape("<h1>This is a header</h1"); // => "&lt;h1&gt;This is a header&lt;/h1&gt;"
+```
+
+### unescape
+
+`String -> String`
+
+Returns a new string with escaped HTML entities unescaped, without the use of the `Document` object.
+
+```js
+RT.unescape("&lt;h1&gt;This is a header&lt;/h1&gt;"); // => "<h1>This is a header</h1>"
+```

@@ -56,6 +56,7 @@
 > > `rightJoin`
 >
 > ### [String](#string-1)
+> > `clean`
 >
 
 # Function
@@ -256,3 +257,15 @@ An `R.sort` predicate that returns a new array of strings or object with the val
 `([Object] t1, [Object] t2, String pk, String fk) -> [Object] t2`
 
 # String
+
+### clean
+
+`String -> String`
+
+Returns a new string with trimmed left and right-hand whitespace and repeating spaces and tabs replaced by a single space.
+
+```js
+RT.clean("   clean   \t       this  ");
+
+// => "clean this"
+``` 

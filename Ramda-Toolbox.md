@@ -3,6 +3,8 @@
 > ### [Function](#function-1)
 > > `coerceBoolean`
 > >
+> > `coerceString`
+> >
 > > `createMask`
 >
 > ### [List](#list-1)
@@ -72,6 +74,18 @@ RT.coerceBoolean("true");           // => true
 RT.coerceBoolean("false");          // => false
 RT.coerceBoolean(0);                // => 0
 RT.coerceBoolean("something else"); // => "something else"
+```
+
+### coerceString
+
+`Any -> String`
+
+Attempts to coerce a value to a string, ignoring `null` or `undefined` inputs. Any number beginning with `0` that isn't followed by an `8` or a `9` will throw a `SyntaxError: Unexpected number`.
+
+```js
+RT.coerceString(0123456); // => SyntaxError: Unexpected number
+RT.coerceString(null);    // => null
+RT.coerceString(1248);    // => "1248"
 ```
 
 ### createMask

@@ -62,6 +62,8 @@
 > >
 > > `escape`
 > >
+> > `splitLines`
+> >
 > > `unescape`
 >
 
@@ -296,6 +298,16 @@ Returns a new string with HTML entities escaped, without the use of the `Documen
 
 ```js
 RT.escape("<h1>This is a header</h1"); // => "&lt;h1&gt;This is a header&lt;/h1&gt;"
+```
+
+### splitLines
+
+`String -> String[]`
+
+Returns an array of strings, split at the newline (`\n`) character.
+
+```js
+RT.splitLines("hello\nworld"); // => ["hello", "world"]
 ```
 
 ### unescape

@@ -58,7 +58,11 @@
 > > `rightJoin`
 >
 > ### [String](#string-1)
+> > `camelize`
+> >
 > > `capitalize`
+> >
+> > `classify`
 > >
 > > `clean`
 > >
@@ -66,7 +70,13 @@
 > >
 > > `escape`
 > >
+> > `kebabize`
+> >
 > > `normalize`
+> >
+> > `pascalize`
+> >
+> > `snakeize`
 > >
 > > `splitLines`
 > >

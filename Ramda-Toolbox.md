@@ -58,9 +58,13 @@
 > > `rightJoin`
 >
 > ### [String](#string-1)
+> > `capitalize`
+> >
 > > `clean`
 > >
 > > `escape`
+> >
+> > `normalize`
 > >
 > > `splitLines`
 > >
@@ -284,6 +288,17 @@ An `R.sort` predicate that returns a new array of strings or object with the val
 
 # String
 
+### capitalize
+
+`String -> String`
+
+Returns a new string with the first alphabetic (non-numeric or special) character capitalized. This function disregards the case for other characters and only capitalizes the first character. To force the rest of the string to be lowercase, check out `normalize`.
+
+```js
+RT.capitalize("this is capitalized.");                  // => "This is capitalized."
+RT.capitalize("i DON'T KNOW WHAT WE'RE YELLING ABOUT"); // => "I DON'T KNOW WHAT WE'RE YELLING ABOUT"
+```
+
 ### clean
 
 `String -> String`
@@ -304,6 +319,17 @@ Returns a new string with HTML entities escaped, without the use of the `Documen
 
 ```js
 RT.escape("<h1>This is a header</h1"); // => "&lt;h1&gt;This is a header&lt;/h1&gt;"
+```
+
+### normalize
+
+`String -> String`
+
+Returns a new string with the first alphabetic (non-numeric or special) character capitalized, and the remained of the string is lowercase. All initial characters preceding a sentence-ending punctuation mark are also capitalized.
+
+```js
+RT.normalize("i AM NORMALIZED.");                                    // => "I am normalized."
+RT.normalize("i too am normalized. i also have a second sentence."); // => "I too am normalized. I also have a second sentence."
 ```
 
 ### splitLines

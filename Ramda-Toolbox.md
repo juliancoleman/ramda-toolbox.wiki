@@ -352,7 +352,7 @@ Formats a string to be Jaden-Smith-esque. The returned result will be `normalize
 
 ```js
 RT.titleize("I talk like Jaden Smith."); // => "I Talk Like Jaden Smith."
-RT.titleize("uSeFuL fOr BoOk TiTlEs");  // => "Useful For Book Titles"
+RT.titleize("uSeFuL fOr BoOk TiTlEs");   // => "Useful For Book Titles"
 ``` 
 
 ### unescape

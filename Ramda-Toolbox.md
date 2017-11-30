@@ -68,6 +68,8 @@
 > >
 > > `splitLines`
 > >
+> > `titleize`
+> >
 > > `unescape`
 >
 
@@ -341,6 +343,17 @@ Returns an array of strings, split at the newline (`\n`) character.
 ```js
 RT.splitLines("hello\nworld"); // => ["hello", "world"]
 ```
+
+### titleize
+
+`String -> String`
+
+Formats a string to be Jaden-Smith-esque. The returned result will be `normalize`d.
+
+```js
+RT.titleize("I talk like Jaden Smith."); // => "I Talk Like Jaden Smith."
+RT.titleize("uSeFuL fOr BoOk TiTlEs");  // => "Useful For Book Titles"
+``` 
 
 ### unescape
 

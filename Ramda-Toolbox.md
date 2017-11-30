@@ -62,6 +62,8 @@
 > >
 > > `clean`
 > >
+> > `decapitalize`
+> >
 > > `escape`
 > >
 > > `normalize`
@@ -311,7 +313,18 @@ Returns a new string with trimmed left and right-hand whitespace and repeating s
 RT.clean("   clean   \t       this  ");
 
 // => "clean this"
-``` 
+```
+
+### decapitalize
+
+`String -> String`
+
+Returns a new string with the first alphabetic (non-numeric or special) character as lowercase. This function disregards the case for other characters and only makes the first character lowercase. To force the rest of the string to be lowercase, simply use `R.toLower`, or `String.prototype.toLowerCase();`.
+
+```js
+RT.decapitalize("I");            // => "i"
+RT.decapitalize("Hello, World"); // => "hello, World"
+```
 
 ### escape
 

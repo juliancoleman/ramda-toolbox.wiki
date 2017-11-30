@@ -91,12 +91,13 @@
 
 `String -> Boolean`
 
-Attempts to coerce a string bool into an actual bool. This only coerces the strings "true" and "false", and leaves other inputs alone to their original data type.
+Attempts to coerce a string bool into an actual bool. This only coerces the strings "true", "false", 0, and 1, and leaves other inputs alone to their original data type.
 
 ```js
 RT.coerceBoolean("true");           // => true
 RT.coerceBoolean("false");          // => false
-RT.coerceBoolean(0);                // => 0
+RT.coerceBoolean(1);                // => true
+RT.coerceBoolean(0);                // => false
 RT.coerceBoolean("something else"); // => "something else"
 ```
 

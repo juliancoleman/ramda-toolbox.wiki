@@ -325,7 +325,7 @@ RT.escape("<h1>This is a header</h1"); // => "&lt;h1&gt;This is a header&lt;/h1&
 
 `String -> String`
 
-Returns a new string with the first alphabetic (non-numeric or special) character capitalized, and the remained of the string is lowercase. All initial characters preceding a sentence-ending punctuation mark are also capitalized.
+Returns a new string where the first alphabetic (non-numeric or special) character is capitalized, and the remainder of the string is lowercase. All initial characters preceding a sentence-ending punctuation mark are also capitalized.
 
 ```js
 RT.normalize("i AM NORMALIZED.");                                    // => "I am normalized."

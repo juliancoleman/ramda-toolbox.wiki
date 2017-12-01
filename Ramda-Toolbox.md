@@ -62,8 +62,6 @@
 > >
 > > `capitalize`
 > >
-> > `classify`
-> >
 > > `clean`
 > >
 > > `decapitalize`
@@ -303,6 +301,25 @@ An `R.sort` predicate that returns a new array of strings or object with the val
 
 # String
 
+### camelize
+
+`String -> String`
+
+Returns a new string, converting `camelCase`, `PascalCase`, `kebab-case`, `snake_case`, lowercase (with spaces), uppercase (with spaces), and titlecase (with spaces) into `camelCase`.
+
+```js
+camelize("mozTransform"),   // camelCase
+camelize("MozTransform"),   // PascalCase
+camelize("-moz-transform"), // kebab-case
+camelize("moz_transform"),  // snake-case
+camelize("moz transform"),  // lowercase
+camelize("moztransform"),   // lowercase (no spaces)
+camelize("MOZ TRANSFORM"),  // uppercase
+camelize("Moz Transform"),  // titlecase
+
+// => all return "mozTransform", except for `lowercase/uppercase (no spaces)`
+```
+
 ### capitalize
 
 `String -> String`
@@ -347,6 +364,25 @@ Returns a new string with HTML entities escaped, without the use of the `Documen
 RT.escape("<h1>This is a header</h1"); // => "&lt;h1&gt;This is a header&lt;/h1&gt;"
 ```
 
+### kebabize
+
+`String -> String`
+
+Returns a new string, converting `camelCase`, `PascalCase`, `kebab-case`, `snake_case`, lowercase (with spaces), uppercase (with spaces), and titlecase (with spaces) into `kebab-case`.
+
+```js
+kebabize("mozTransform"),   // camelCase
+kebabize("MozTransform"),   // PascalCase
+kebabize("-moz-transform"), // kebab-case
+kebabize("moz_transform"),  // snake_case
+kebabize("moz transform"),  // lowercase
+kebabize("moztransform"),   // lowercase (no spaces)
+kebabize("MOZ TRANSFORM"),  // uppercase
+kebabize("Moz Transform"),  // titlecase
+
+// => all return "moz-transform", except for `lowercase/uppercase (no spaces)`
+```
+
 ### normalize
 
 `String -> String`
@@ -356,6 +392,44 @@ Returns a new string where the first alphabetic (non-numeric or special) charact
 ```js
 RT.normalize("i AM NORMALIZED.");                                    // => "I am normalized."
 RT.normalize("i too am normalized. i also have a second sentence."); // => "I too am normalized. I also have a second sentence."
+```
+
+### pascalize
+
+`String -> String`
+
+Returns a new string, converting `camelCase`, `PascalCase`, `kebab-case`, `snake_case`, lowercase (with spaces), uppercase (with spaces), and titlecase (with spaces) into `PascalCase`.
+
+```js
+pascalize("mozTransform"),   // camelCase
+pascalize("MozTransform"),   // PascalCase
+pascalize("-moz-transform"), // kebab-case
+pascalize("moz_transform"),  // snake_case
+pascalize("moz transform"),  // lowercase
+pascalize("moztransform"),   // lowercase (no spaces)
+pascalize("MOZ TRANSFORM"),  // uppercase
+pascalize("Moz Transform"),  // titlecase
+
+// => all return "MozTransform", except for `lowercase/uppercase (no spaces)`
+```
+
+### snakeize
+
+`String -> String`
+
+Returns a new string, converting `camelCase`, `PascalCase`, `kebab-case`, `snake_case`, lowercase (with spaces), uppercase (with spaces), and titlecase (with spaces) into `snake_case`.
+
+```js
+snakeize("mozTransform"),   // camelCase
+snakeize("MozTransform"),   // PascalCase
+snakeize("-moz-transform"), // kebab-case
+snakeize("moz_transform"),  // snake_case
+snakeize("moz transform"),  // lowercase
+snakeize("moztransform"),   // lowercase (no spaces)
+snakeize("MOZ TRANSFORM"),  // uppercase
+snakeize("Moz Transform"),  // titlecase
+
+// => all return "moz_transform", except for `lowercase/uppercase (no spaces)`
 ```
 
 ### splitLines

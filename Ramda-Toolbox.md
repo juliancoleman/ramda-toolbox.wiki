@@ -317,10 +317,10 @@ Returns a new string, converting `camelCase`, `PascalCase`, `kebab-case`, `snake
 ```js
 RT.camelize("mozTransform"),   // camelCase
 RT.camelize("MozTransform"),   // PascalCase
-Rt.camelize("-moz-transform"), // kebab-case
+RT.camelize("-moz-transform"), // kebab-case
 RT.camelize("moz_transform"),  // snake-case
-Rt.camelize("moz transform"),  // lowercase
-Rt.camelize("moztransform"),   // lowercase (no spaces)
+RT.camelize("moz transform"),  // lowercase
+RT.camelize("moztransform"),   // lowercase (no spaces)
 RT.camelize("MOZ TRANSFORM"),  // uppercase
 RT.camelize("Moz Transform"),  // titlecase
 

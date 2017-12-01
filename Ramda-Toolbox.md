@@ -371,7 +371,8 @@ RT.decapitalize("Hello, World"); // => "hello, World"
 Returns a new string with HTML entities escaped, without the use of the `Document` object.
 
 ```js
-RT.escape("<h1>This is a header</h1"); // => "&lt;h1&gt;This is a header&lt;/h1&gt;"
+RT.escape("<h1>This is a header</h1>");
+// => "&lt;h1&gt;This is a header&lt;/h1&gt;"
 ```
 
 ### kebabize
@@ -473,5 +474,6 @@ RT.titleize("uSeFuL fOr BoOk TiTlEs");   // => "Useful For Book Titles"
 Returns a new string with escaped HTML entities unescaped, without the use of the `Document` object.
 
 ```js
-RT.unescape("&lt;h1&gt;This is a header&lt;/h1&gt;"); // => "<h1>This is a header</h1>"
+RT.unescape("&lt;h1&gt;This is a header&lt;/h1&gt;");
+// => "<h1>This is a header</h1>"
 ```

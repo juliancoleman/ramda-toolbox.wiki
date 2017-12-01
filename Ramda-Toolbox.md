@@ -118,7 +118,8 @@ RT.coerceString(1248);    // => "1248"
 Creates a mask from an array of boolean values. Max size can be 32 values, as JavaScript integers are 32-bit signed.
 
 ```js
-RT.createMask([true, true, false, true]); // => 13 (00000000000000000000000000001101)
+RT.createMask([true, true, false, true]);
+// => 13 (00000000000000000000000000001101)
 ```
 
 # List

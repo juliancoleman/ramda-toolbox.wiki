@@ -129,7 +129,13 @@ RT.createMask([true, true, false, true]); // => 13 (0000000000000000000000000000
 
 ### getRange
 
-`Array -> Array`
+`Number[] -> Number[]`
+
+Returns a new array with only the min and max values of an array.
+
+```js
+RT.getRange([-1, -4, 4, 1]); // => [-4, 4]
+```
 
 ### indexByKey
 
@@ -226,7 +232,7 @@ const Promise = require("bluebird");
 const { getUsers } = require("./path/to/api");
 
 Promise.method(async () => {
-  const assocById = assocByKey("id");
+  const assocById = RT.assocByKey("id");
   const users = await getUsers();
 
   /*
@@ -308,14 +314,14 @@ An `R.sort` predicate that returns a new array of strings or object with the val
 Returns a new string, converting `camelCase`, `PascalCase`, `kebab-case`, `snake_case`, lowercase (with spaces), uppercase (with spaces), and titlecase (with spaces) into `camelCase`.
 
 ```js
-camelize("mozTransform"),   // camelCase
-camelize("MozTransform"),   // PascalCase
-camelize("-moz-transform"), // kebab-case
-camelize("moz_transform"),  // snake-case
-camelize("moz transform"),  // lowercase
-camelize("moztransform"),   // lowercase (no spaces)
-camelize("MOZ TRANSFORM"),  // uppercase
-camelize("Moz Transform"),  // titlecase
+RT.camelize("mozTransform"),   // camelCase
+RT.camelize("MozTransform"),   // PascalCase
+Rt.camelize("-moz-transform"), // kebab-case
+RT.camelize("moz_transform"),  // snake-case
+Rt.camelize("moz transform"),  // lowercase
+Rt.camelize("moztransform"),   // lowercase (no spaces)
+RT.camelize("MOZ TRANSFORM"),  // uppercase
+RT.camelize("Moz Transform"),  // titlecase
 
 // => all return "mozTransform", except for `lowercase/uppercase (no spaces)`
 ```
@@ -327,8 +333,11 @@ camelize("Moz Transform"),  // titlecase
 Returns a new string with the first alphabetic (non-numeric or special) character capitalized. This function disregards the case for other characters and only capitalizes the first character. To force the rest of the string to be lowercase, check out `normalize`.
 
 ```js
-RT.capitalize("this is capitalized.");                  // => "This is capitalized."
-RT.capitalize("i DON'T KNOW WHAT WE'RE YELLING ABOUT"); // => "I DON'T KNOW WHAT WE'RE YELLING ABOUT"
+RT.capitalize("this is capitalized.");
+// => "This is capitalized."
+
+RT.capitalize("i DON'T KNOW WHAT WE'RE YELLING ABOUT");
+// => "I DON'T KNOW WHAT WE'RE YELLING ABOUT"
 ```
 
 ### clean
@@ -371,14 +380,14 @@ RT.escape("<h1>This is a header</h1"); // => "&lt;h1&gt;This is a header&lt;/h1&
 Returns a new string, converting `camelCase`, `PascalCase`, `kebab-case`, `snake_case`, lowercase (with spaces), uppercase (with spaces), and titlecase (with spaces) into `kebab-case`.
 
 ```js
-kebabize("mozTransform"),   // camelCase
-kebabize("MozTransform"),   // PascalCase
-kebabize("-moz-transform"), // kebab-case
-kebabize("moz_transform"),  // snake_case
-kebabize("moz transform"),  // lowercase
-kebabize("moztransform"),   // lowercase (no spaces)
-kebabize("MOZ TRANSFORM"),  // uppercase
-kebabize("Moz Transform"),  // titlecase
+RT.kebabize("mozTransform"),   // camelCase
+RT.kebabize("MozTransform"),   // PascalCase
+RT.kebabize("-moz-transform"), // kebab-case
+RT.kebabize("moz_transform"),  // snake_case
+RT.kebabize("moz transform"),  // lowercase
+RT.kebabize("moztransform"),   // lowercase (no spaces)
+RT.kebabize("MOZ TRANSFORM"),  // uppercase
+RT.kebabize("Moz Transform"),  // titlecase
 
 // => all return "moz-transform", except for `lowercase/uppercase (no spaces)`
 ```
@@ -390,8 +399,11 @@ kebabize("Moz Transform"),  // titlecase
 Returns a new string where the first alphabetic (non-numeric or special) character is capitalized, and the remainder of the string is lowercase. All initial characters preceding a sentence-ending punctuation mark are also capitalized.
 
 ```js
-RT.normalize("i AM NORMALIZED.");                                    // => "I am normalized."
-RT.normalize("i too am normalized. i also have a second sentence."); // => "I too am normalized. I also have a second sentence."
+RT.normalize("i AM NORMALIZED.");
+// => "I am normalized."
+
+RT.normalize("i too am normalized. i also have a second sentence.");
+// => "I too am normalized. I also have a second sentence."
 ```
 
 ### pascalize
@@ -401,14 +413,14 @@ RT.normalize("i too am normalized. i also have a second sentence."); // => "I to
 Returns a new string, converting `camelCase`, `PascalCase`, `kebab-case`, `snake_case`, lowercase (with spaces), uppercase (with spaces), and titlecase (with spaces) into `PascalCase`.
 
 ```js
-pascalize("mozTransform"),   // camelCase
-pascalize("MozTransform"),   // PascalCase
-pascalize("-moz-transform"), // kebab-case
-pascalize("moz_transform"),  // snake_case
-pascalize("moz transform"),  // lowercase
-pascalize("moztransform"),   // lowercase (no spaces)
-pascalize("MOZ TRANSFORM"),  // uppercase
-pascalize("Moz Transform"),  // titlecase
+RT.pascalize("mozTransform"),   // camelCase
+RT.pascalize("MozTransform"),   // PascalCase
+RT.pascalize("-moz-transform"), // kebab-case
+RT.pascalize("moz_transform"),  // snake_case
+RT.pascalize("moz transform"),  // lowercase
+RT.pascalize("moztransform"),   // lowercase (no spaces)
+RT.pascalize("MOZ TRANSFORM"),  // uppercase
+RT.pascalize("Moz Transform"),  // titlecase
 
 // => all return "MozTransform", except for `lowercase/uppercase (no spaces)`
 ```
@@ -420,14 +432,14 @@ pascalize("Moz Transform"),  // titlecase
 Returns a new string, converting `camelCase`, `PascalCase`, `kebab-case`, `snake_case`, lowercase (with spaces), uppercase (with spaces), and titlecase (with spaces) into `snake_case`.
 
 ```js
-snakeize("mozTransform"),   // camelCase
-snakeize("MozTransform"),   // PascalCase
-snakeize("-moz-transform"), // kebab-case
-snakeize("moz_transform"),  // snake_case
-snakeize("moz transform"),  // lowercase
-snakeize("moztransform"),   // lowercase (no spaces)
-snakeize("MOZ TRANSFORM"),  // uppercase
-snakeize("Moz Transform"),  // titlecase
+RT.snakeize("mozTransform"),   // camelCase
+RT.snakeize("MozTransform"),   // PascalCase
+RT.snakeize("-moz-transform"), // kebab-case
+RT.snakeize("moz_transform"),  // snake_case
+RT.snakeize("moz transform"),  // lowercase
+RT.snakeize("moztransform"),   // lowercase (no spaces)
+RT.snakeize("MOZ TRANSFORM"),  // uppercase
+RT.snakeize("Moz Transform"),  // titlecase
 
 // => all return "moz_transform", except for `lowercase/uppercase (no spaces)`
 ```

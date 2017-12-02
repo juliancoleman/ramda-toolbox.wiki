@@ -126,7 +126,28 @@ RT.createMask([true, true, false, true]);
 
 ### filterByKey
 
-`Array | Object -> Array | Object`
+`(String s, Array | Object) -> Array | Object`
+
+Returns a new array or object (depending on the input), filtered by `R.has`.
+
+```js
+const arr = [
+  {
+    "id": 1,
+    "subscribed": true,
+    "first_name": "Julian",
+    "last_name": "Coleman",
+  },
+  {
+    "id": 2,
+    "first_name": "Edward",
+    "last_name": "Bramanti",
+  },
+];
+
+RT.filterByKey("subscribed", arr);
+// => [{ id: 1, subscribed: true, first_name: "Julian", last_name: "Coleman" }]
+```
 
 ### getRange
 
@@ -191,15 +212,55 @@ results in the following output
 
 `Array | Object -> Array | Object`
 
+Returns a new array or object (depending on the input), rejecting by `R.has`.
+
+```js
+const arr = [
+  {
+    "id": 1,
+    "subscribed": true,
+    "first_name": "Julian",
+    "last_name": "Coleman",
+  },
+  {
+    "id": 2,
+    "first_name": "Edward",
+    "last_name": "Bramanti",
+  },
+];
+
+RT.rejectByKey("subscribed", arr);
+// => [{ id: 2, first_name: "Edward", last_name: "Bramanti" }]
+```
+
 # Logic
 
 ### filterInt
 
 `String -> Number | NaN`
 
+It is sometimes useful to have a stricter way to parse int values.
+
+```js
+RT.filterInt('421');              // 421
+RT.filterInt('-421');             // -421
+RT.filterInt('+421');             // 421
+RT.filterInt('Infinity');         // Infinity
+RT.filterInt('421e+0');           // NaN
+RT.filterInt('421hop');           // NaN
+RT.filterInt('hop1.61803398875'); // NaN
+RT.filterInt('1.61803398875');    // NaN
+```
+
 ### hexToRgb
 
 `String -> Object`
+
+Takes in a 6-digit hex code (without the `#`), and returns an object with the RGB values. Makes use of the provided `bitwise` functions.
+
+```js
+RT.hexToRgb("ff0000"); // => { red: 255, blue: 0, green: 0 }
+```
 
 # Math
 

@@ -266,19 +266,51 @@ RT.hexToRgb("ff0000"); // => { red: 255, blue: 0, green: 0 }
 
 ### bitwiseAnd
 
+`(Number b, Number a) -> Number`
+
+Returns the result of `a & b`. The arguments are backwards for currying purposes.
+
 ### bitwiseLeftShift
+
+`(Number b, Number a) -> Number`
+
+Returns the result of `a << b`. The arguments are backwards for currying purposes.
 
 ### bitwiseNot
 
+`Number a -> Number`
+
+Returns the result of `~a`.
+
+### bitwiseOr
+
+`(Number b, Number a) -> Number`
+
+Returns the result of `a | b`. The arguments are backwards for currying purposes.
+
 ### bitwiseSPRightShift
+
+`(Number b, Number a) -> Number`
+
+Returns the result of `a >> b`. The arguments are backwards for currying purposes.
 
 ### bitwiseXor
 
+`(Number b, Number a) -> Number`
+
+Returns the result of `a ^ b`. The arguments are backwards for currying purposes.
+
 ### bitwiseZFRightShift
+
+`(Number b, Number a) -> Number`
+
+Returns the result of `a >>> b`. The arguments are backwards for currying purposes.
 
 ### mask
 
 `Number -> Number`
+
+Returns the result of performing `bitwiseAnd(0xff)` on a number.
 
 # Object
 

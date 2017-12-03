@@ -8,7 +8,7 @@ As with Ramda, all functions with more than one argument take in their arguments
 
 ```js
 R.compose(
-  R.map(R.filter(R.has("lastLogIn"))),
+  R.map(RT.filterByKey("lastLogIn")),
   RT.assocByKey("id")
 )(myTestObj);
 ```
